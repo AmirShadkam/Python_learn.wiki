@@ -1,7 +1,9 @@
 # Read CSV File
 
 # DataFrame _ Rename column
-
+```python
+df.rename(columns={'oldName1': 'newName1', 'oldName2': 'newName2'}, inplace=True)
+```
 # DataFrame _ Index
 * Get index 
  
