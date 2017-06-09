@@ -18,7 +18,10 @@ np.argmax(df['Gold'])
 df[df['Gold'] == max(df['Gold'])].index.tolist()
 ```
 # DataFrame _ position
-## LOC
+## multiple columns
+`df[['Col_1','Col_2']]`
+## Row by index
+`df.loc('Alabama')`
 ## ILOC
 ## ix
 
