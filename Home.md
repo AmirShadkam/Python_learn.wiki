@@ -24,7 +24,7 @@ df[df['Gold'] == max(df['Gold'])].index.tolist()
 `df[['Col_1','Col_2']]`
 ## Row by index
 `df.loc('Alabama')`
-## ILOC
+## ILOC[]
 ## ix
 
 
